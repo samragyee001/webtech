@@ -1,0 +1,56 @@
+        #navbar{
+            height: 80px;
+            width:100%;
+            background-color: rgb(135, 135, 184);
+            /* text-align: center;
+            align-content: center; */
+        }
+        #navbar a{
+            background-color: rgb(135, 135, 184);
+            color: rgb(133, 62, 44);
+            text-decoration: none;
+            font-size: 25px;
+        
+            /* margin top not in inline */
+            display: inline-block;
+            /* margin-top: 20px; */
+            margin-left: 20px;
+            padding: 25px;
+
+        }
+        #navbar a:hover{
+            color: beige;
+            background-color: rgb(100, 100, 158);
+
+        }
+#slider{
+    height: 350px;
+    width: 100%;
+    background-color: rgb(228, 240, 240);
+    display: flex;
+}
+#left{
+height:100%;
+width: 60%;
+background-color: lightblue;
+}
+
+#right{
+    height:100%;
+    width: 40%;
+    background-color: lightcoral;
+}
+
+
+#top {
+    height: 50%;
+    width: 100%;
+    background-color: lightpink;
+}
+
+
+#bottom {
+    height: 50%;
+    width: 100%;
+    background-color: lightyellow;
+}
