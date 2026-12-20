@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homepage</title>
  <link rel="stylesheet" href="style.css">
+ <script src="validate.js"></script>
+
 </head>
 <body>
     <div id="navbar">
@@ -14,20 +16,31 @@
         <a href="contact.html">Contact</a>
     </div>
     <div class="container">
-        <span class="title">Login</span>
         <div id="login_form">
+            <form action="login_process.php" method="post" onsubmit="return validateLoginForm()">
             <div>
                 <label>Username:</label>
-                <input type="text" id="username" name="username" placeholder="username">
+                <input type="text" id="username" name="username" placeholder="username" 
+                onkeypress= "clearErrorMsg('username')">
+                <div id="username_error"></div>
+
             </div>
             <div>
                 <label>Password:</label>
-                <input type="Password" id="password" name="password" placeholder="password">
+                <input type="Password" id="password" name="password" placeholder="password" 
+                onkeypress= "clearErrorMsg('password')">
+                <div id="password_error"></div>
+
+            </div>
+            <div>
+                <label>Remember me:</label>
+                <input type="checkbox" id="remember_me">
             </div>
             <div >
                 <label ></label>
                 <input type="submit" name="submit" id="submit_btn">
             </div>
+        </form>
         </div>
     </div>
     

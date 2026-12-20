@@ -173,3 +173,7 @@ float:right ;
   height: 200px;
   border-radius: 8px;
 }
+
+#username_error, #password_error{
+  color: red;
+}
